@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "titre": "Croix du Bon Pasteur",
+      "description": "Le Christ portant l'agneau, sur liberty fleuri.",
+      "prix": "Encadrée dès 29 €",
+      "image": "/img/croix-fleurie.jpg"
+    },
+    {
+      "titre": "Vierge à l'Enfant",
+      "description": "Médaillon ovale festonné, ici sur rayure bleu ciel.",
+      "prix": "Encadrée dès 29 €",
+      "image": "/img/vierge-rayee.jpg"
+    },
+    {
+      "titre": "Croix de la Vierge",
+      "description": "La Vierge en prière sur une croix aux bords arrondis.",
+      "prix": "Encadrée dès 29 €",
+      "image": "/img/croix-vierge.jpg"
+    },
+    {
+      "titre": "Vierge à l'Enfant, fleurs roses",
+      "description": "Le même médaillon, en version douce et fleurie.",
+      "prix": "Encadrée dès 29 €",
+      "image": "/img/vierge-rose.jpg"
+    },
+    {
+      "titre": "Grand et petit format",
+      "description": "Sur tissu argenté ou rouge de Noël, au choix.",
+      "prix": "23 € à 32 €",
+      "image": "/img/croix-argent.jpg"
+    },
+    {
+      "titre": "La colombe",
+      "description": "Symbole de paix, à poser ou suspendre.",
+      "prix": "Dès 20 €",
+      "image": "/img/colombe.jpg"
+    },
+    {
+      "titre": "Médaillon Sainte Famille",
+      "description": "Petit médaillon à suspendre, parfait au sapin.",
+      "prix": "Suspendu dès 23 €",
+      "image": "/img/medaillon.jpg"
+    },
+    {
+      "titre": "Croix sur jungle orangée",
+      "description": "Pour un intérieur plein de couleurs.",
+      "prix": "Encadrée dès 29 €",
+      "image": "/img/croix-orange.jpg"
+    }
+  ]
+}

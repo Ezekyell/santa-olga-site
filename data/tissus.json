@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "nom": "Fleurs roses",
+      "image": "/img/t-liberty-rose.jpg"
+    },
+    {
+      "nom": "Fleurs d'automne",
+      "image": "/img/t-liberty-moutarde.jpg"
+    },
+    {
+      "nom": "Petites fleurs bleues",
+      "image": "/img/t-liberty-bleu.jpg"
+    },
+    {
+      "nom": "Rayure ciel",
+      "image": "/img/t-rayure-ciel.jpg"
+    },
+    {
+      "nom": "Indienne bleu nuit",
+      "image": "/img/t-indienne-bleue.jpg"
+    },
+    {
+      "nom": "Indienne lavande",
+      "image": "/img/t-kalamkari.jpg"
+    },
+    {
+      "nom": "Indienne écrue",
+      "image": "/img/t-indienne-ecru.jpg"
+    },
+    {
+      "nom": "Jungle orangée",
+      "image": "/img/t-jungle-orange.jpg"
+    },
+    {
+      "nom": "Toile de Jouy",
+      "image": "/img/t-toile-jouy.jpg"
+    },
+    {
+      "nom": "Rouge de Noël",
+      "image": "/img/t-rouge.jpg"
+    },
+    {
+      "nom": "Fine rayure marine",
+      "image": "/img/t-rayure-chocolat.jpg"
+    },
+    {
+      "nom": "Rayure taupe",
+      "image": "/img/t-rayure-grise.jpg"
+    }
+  ]
+}
