@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Santa Olga Créations : objets religieux en plâtre faits main, croix, Vierges à l'Enfant, colombes et médaillons sur tissus choisis.">
+<link rel="icon" href="/img/logo.png">
+<title>Santa Olga Créations</title>
+<meta name="claude:search" content="Proposition de site vitrine pour une petite marque d'objets religieux en plâtre faits main : croix, Vierges à l'Enfant, colombes et médaillons posés sur des tissus fleuris dans des cadres en bois. On y parcourt les créations et les prix, on compose son cadre en choisissant motif, tissu et taille, on laisse un avis et on envoie une demande par le formulaire de contact. Ambiance artisanale et chaleureuse, couleurs corail, vert d'eau et jaune du logo.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Figtree:wght@400;500;600&family=Yellowtail&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fffaf3;--paper:#fff;--ink:#2b2220;--soft:#6b5b55;--coral:#d9503b;--coral2:#f3a08c;--teal:#2f6f64;--tealbg:#dcebe5;--sun:#f2c419;--wood:#e4c79c;--line:#ecdccb}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.08;margin:0 0 .4em;letter-spacing:-.01em}
+h1{font-size:clamp(36px,5.4vw,58px)}h2{font-size:clamp(30px,4vw,46px)}h3{font-size:21px}
+p{margin:0 0 1em}a{color:inherit}
+.script{font-family:Yellowtail,cursive;color:var(--coral);font-size:1.5em;line-height:1;display:block;margin-bottom:.15em}
+.band{padding-block:clamp(48px,7vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1200px;margin:0 auto}
+.lead{font-size:18px;color:var(--soft);max-width:60ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:999px;border:2px solid var(--coral);background:var(--coral);color:#fff;font:600 16px Figtree,sans-serif;text-decoration:none;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--coral)}
+.btn:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+
+/* header */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:rgba(255,250,243,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:11}
+.nav{max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.brand img{width:52px;height:52px}
+.brand span{font-family:Yellowtail,cursive;font-size:28px;color:var(--coral)}
+.nav nav{display:flex;gap:22px}
+.nav nav a{text-decoration:none;font-weight:500}
+.nav nav a:hover{color:var(--coral)}
+.nav .btn{min-height:44px;padding:0 18px}
+@media(max-width:860px){.nav nav{display:none}}
+
+/* hero */
+.hero{background:var(--tealbg)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero h1 em{font-style:normal;color:var(--coral)}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:32px;font-size:15px;color:var(--soft)}
+.facts b{display:block;font-family:Fraunces,serif;font-size:24px;color:var(--teal)}
+.heroimg{position:relative}
+.heroimg>img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:220px 220px 18px 18px;border:10px solid #fff;box-shadow:0 24px 50px rgba(47,111,100,.25)}
+.heroimg .badge{position:absolute;left:-18px;bottom:28px;width:clamp(96px,14vw,140px);transform:rotate(-8deg);filter:drop-shadow(0 10px 18px rgba(0,0,0,.2))}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.heroimg{max-width:440px;margin:0 auto;width:100%}.heroimg .badge{left:-6px}}
+
+/* creations */
+.head{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:24px}
+.card{background:var(--paper);border-radius:16px;overflow:hidden;box-shadow:0 2px 0 var(--line)}
+.card img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.card div{padding:16px 18px 20px}
+.card h3{margin-bottom:4px}
+.card p{margin:0;color:var(--soft);font-size:15px}
+.price{display:inline-block;margin-top:10px;font-weight:600;color:var(--coral)}
+
+/* prices */
+.tarifs{background:var(--coral);color:#fff}
+.tarifs .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.tarifs .script{color:var(--sun)}
+.tarifs .lead{color:#ffe9e2}
+.ptable{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);background:#fff;color:var(--ink);border-radius:18px;overflow:hidden}
+.ptable>*{padding:16px 18px;border-bottom:1px solid var(--line)}
+.ptable .h{font-weight:600;color:var(--soft);font-size:14px;background:#fff6ef}
+.ptable .r{font-weight:600}
+.ptable .v{font-family:Fraunces,serif;font-size:28px;color:var(--coral)}
+.ptable small{display:block;font:400 13px Figtree,sans-serif;color:var(--soft)}
+@media(max-width:760px){.tarifs .wrap{grid-template-columns:1fr}.ptable>*{padding:12px}.ptable .v{font-size:22px}}
+
+/* configurator */
+.config .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}
+.stage{position:sticky;top:96px;display:grid;place-items:center;background:#f4e9dc;border-radius:22px;padding:clamp(24px,5vw,56px)}
+.frame{width:min(100%,380px);aspect-ratio:3/4;padding:18px;background:linear-gradient(135deg,#f1dcb8,#d9b684 55%,#e9d0a6);box-shadow:0 22px 40px rgba(60,40,20,.28),inset 0 0 0 2px rgba(255,255,255,.4);transition:width .3s}
+.frame.small{width:min(78%,290px);padding:14px}
+.fabric{width:100%;height:100%;display:grid;place-items:center;background-size:220px;box-shadow:inset 0 3px 8px rgba(0,0,0,.35)}
+.fabric svg{width:66%;height:auto;filter:drop-shadow(5px 8px 6px rgba(0,0,0,.35))}
+.stage p{margin:18px 0 0;font-size:13px;color:var(--soft);text-align:center}
+.step{margin-bottom:28px}
+.step h3{display:flex;gap:10px;align-items:center}
+.step h3 i{font-style:normal;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--teal);color:#fff;font:600 15px Figtree,sans-serif;flex:none}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{min-height:44px;padding:0 16px;border-radius:999px;border:2px solid var(--line);background:#fff;font:500 15px Figtree,sans-serif;cursor:pointer;color:var(--ink)}
+.chip[aria-pressed=true]{border-color:var(--teal);background:var(--teal);color:#fff}
+.sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:12px}
+.sw button{padding:0;border:0;background:none;cursor:pointer;text-align:center;font:500 12.5px/1.3 Figtree,sans-serif;color:var(--soft)}
+.sw span{display:block;aspect-ratio:1;border-radius:12px;background-size:cover;margin-bottom:6px;border:3px solid #fff;box-shadow:0 0 0 1px var(--line)}
+.sw button[aria-pressed=true] span{box-shadow:0 0 0 3px var(--coral)}
+.total{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:#fff;border-radius:16px;padding:18px 20px;border:1px solid var(--line)}
+.total b{font-family:Fraunces,serif;font-size:30px;color:var(--coral)}
+@media(max-width:860px){.config .wrap{grid-template-columns:1fr}.stage{position:static}}
+
+/* ambiance */
+.amb{background:var(--teal);color:#fff}
+.amb .script{color:var(--sun)}
+.amb .lead{color:#d6ebe4}
+.mosaic{display:grid;grid-auto-flow:dense;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:clamp(140px,18vw,230px);gap:14px;margin-top:32px}
+.mosaic img{width:100%;height:100%;object-fit:cover;border-radius:14px}
+.mosaic .t{grid-row:span 2}.mosaic .w{grid-column:span 2}
+@media(max-width:700px){.mosaic{grid-template-columns:repeat(2,minmax(0,1fr))}.mosaic .w{grid-column:span 2}}
+
+/* avis + contact */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px)}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+.panel{background:#fff;border-radius:20px;padding:clamp(20px,3vw,32px);border:1px solid var(--line)}
+.empty{text-align:center;padding:24px 12px;border:2px dashed var(--line);border-radius:16px;margin-bottom:20px;color:var(--soft)}
+.stars{display:flex;gap:4px;margin-bottom:12px}
+.stars button{width:44px;height:44px;border:0;background:none;font-size:30px;line-height:1;cursor:pointer;color:#e2d4c4;padding:0}
+.stars button.on{color:var(--sun)}
+label{display:block;font-weight:600;font-size:14px;margin:0 0 6px}
+input,textarea,select{width:100%;font:16px Figtree,sans-serif;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fffdfa;color:var(--ink);margin-bottom:14px}
+textarea{min-height:120px;resize:vertical}
+.note{font-size:13px;color:var(--soft);margin-top:8px}
+.ok{background:var(--tealbg);color:var(--teal);padding:14px 16px;border-radius:12px;font-weight:500;margin-top:12px}
+.review{border-bottom:1px solid var(--line);padding:14px 0}
+.review b{color:var(--sun);letter-spacing:2px}
+.insta{display:flex;align-items:center;gap:14px;margin-top:20px;text-decoration:none;font-weight:600}
+.insta svg{width:44px;height:44px;flex:none}
+
+footer{background:var(--ink);color:#e9ddd2;text-align:center}
+footer img{width:96px;margin:0 auto 14px}
+footer p{margin:0 0 6px;font-size:14px}
+</style>
+
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a class="brand" href="#top"><img src="/img/logo.png" alt="Logo Santa Olga Créations"><span>Santa Olga</span></a>
+    <nav><a href="#creations">Créations</a><a href="#composer">Composer son cadre</a><a href="#avis">Avis</a><a href="#contact">Contact</a></nav>
+    <a class="btn" href="#composer">Commander</a>
+  </div>
+</header>
+
+<section class="band hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="script">Fait main, avec amour</span>
+      <h1>Objets religieux en plâtre, habillés de <em>tissus choisis</em></h1>
+      <p class="lead">Croix, Vierges à l'Enfant, colombes et médaillons moulés à la main, puis posés sur un tissu fleuri, rayé ou toile de Jouy dans un cadre en bois clair. Chaque pièce est unique, et c'est vous qui choisissez son tissu.</p>
+      <div class="ctas"><a class="btn" href="#composer">Composer mon cadre</a><a class="btn ghost" href="#creations">Voir les créations</a></div>
+      <div class="facts"><div><b>Plus de 10 tissus</b>au choix</div><div><b>Dès 20 €</b>la petite colombe</div><div><b>Sur commande</b>pour baptêmes et cadeaux</div></div>
+    </div>
+    <div class="heroimg">
+      <img src="/img/hero.jpg" alt="Mur décoré de cadres Santa Olga : croix en plâtre sur tissus fleuris et rayés">
+      <img class="badge" src="/img/logo.png" alt="">
+    </div>
+  </div>
+</section>
+
+<section class="band" id="creations">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="script">La collection</span><h2>Les créations</h2></div>
+      <p class="lead" style="margin:0">Chaque modèle existe en petit ou grand format, encadré ou à suspendre.</p>
+    </div>
+    <div class="grid" id="products"></div>
+  </div>
+</section>
+
+<section class="band tarifs">
+  <div class="wrap">
+    <div>
+      <span class="script">Simple et clair</span>
+      <h2>Les tarifs</h2>
+      <p class="lead">Choisissez la taille, puis la version : le plâtre seul à suspendre, ou encadré sur le tissu de votre choix.</p>
+    </div>
+    <div class="ptable" role="table" aria-label="Tarifs">
+      <div class="h"></div><div class="h">Petit format</div><div class="h">Grand format</div>
+      <div class="r">Suspendu<small>plâtre seul</small></div><div class="v">23 €</div><div class="v">25 €</div>
+      <div class="r">Encadré<small>sur tissu, cadre bois</small></div><div class="v">29 €</div><div class="v">32 €</div>
+      <div class="r" style="border:0">Colombe<small>à poser ou suspendre</small></div><div class="v" style="border:0">20 €<small>petite</small></div><div class="v" style="border:0">25 €<small>moyenne</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="band config" id="composer">
+  <div class="wrap">
+    <div class="stage">
+      <div class="frame" id="frame"><div class="fabric" id="fabric"><svg id="piece" viewBox="0 0 200 260" aria-hidden="true"></svg></div></div>
+      <p>Aperçu indicatif : chaque pièce est moulée et finie à la main.</p>
+    </div>
+    <div>
+      <span class="script">À votre image</span>
+      <h2>Composez votre cadre</h2>
+      <p class="lead">Trois choix, et Olga s'occupe du reste.</p>
+      <div class="step"><h3><i>1</i>Le motif en plâtre</h3><div class="chips" id="motifs"></div></div>
+      <div class="step"><h3><i>2</i>Le tissu</h3><div class="sw" id="fabrics"></div></div>
+      <div class="step"><h3><i>3</i>La taille</h3><div class="chips" id="sizes"></div></div>
+      <div class="total"><div><div id="recap" style="color:var(--soft);font-size:15px"></div><b id="price"></b></div><a class="btn" href="#contact" id="ask">Demander ce cadre</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="band amb">
+  <div class="wrap">
+    <span class="script">Chez vous, au marché de Noël</span>
+    <h2>Ambiance</h2>
+    <p class="lead">Retrouvez Santa Olga sur les marchés de Noël, ou commandez directement pour un baptême, une communion ou un cadeau.</p>
+    <div class="mosaic">
+      <img class="t" src="/img/stand.jpg" alt="Le stand Santa Olga illuminé au marché de Noël">
+      <img class="w" src="/img/table.jpg" alt="Cadres Vierge à l'Enfant et croix sur la table du stand">
+      <img src="/img/medaillon.jpg" alt="Médaillon de la Sainte Famille suspendu au sapin">
+      <img class="t" src="/img/croix-detail.jpg" alt="Détail d'une croix en plâtre sur tissu fleuri">
+      <img src="/img/lampe.jpg" alt="Cadre posé près d'une lampe">
+      <img class="w" src="/img/colombe2.jpg" alt="Colombe en plâtre tenue devant le sapin">
+      <img class="w" src="/img/vierge-stand.jpg" alt="Vierge à l'Enfant sur tissu fleuri rose">
+    </div>
+  </div>
+</section>
+
+<section class="band" id="avis">
+  <div class="wrap two">
+    <div>
+      <span class="script">Vos mots</span>
+      <h2>Les avis</h2>
+      <p class="lead">Vous avez reçu ou offert une création Santa Olga ? Racontez-nous.</p>
+      <div id="reviews"></div>
+    </div>
+    <form class="panel" id="reviewForm" name="avis" method="POST" data-netlify="true" netlify-honeypot="site-web"><input type="hidden" name="form-name" value="avis"><input type="hidden" name="note" id="rNote" value="5"><p hidden><label>Ne pas remplir <input name="site-web"></label></p>
+      <label>Votre note</label>
+      <div class="stars" id="stars"></div>
+      <label for="rName">Prénom</label><input id="rName" name="prenom" required autocomplete="given-name">
+      <label for="rText">Votre avis</label><textarea id="rText" name="avis" required></textarea>
+      <button class="btn" type="submit">Publier mon avis</button>
+      <p class="note">Votre avis sera publié après validation par Olga.</p>
+      <div id="rOk"></div>
+    </form>
+  </div>
+</section>
+
+<section class="band" id="contact" style="background:#f4e9dc">
+  <div class="wrap two">
+    <div>
+      <span class="script">Une question, une commande ?</span>
+      <h2>Contact</h2>
+      <p class="lead">Écrivez à Olga pour une commande, un tissu particulier ou un cadeau de baptême. Elle vous répond personnellement.</p>
+      <a class="insta" href="https://www.instagram.com/santa.olga.creations/"><svg viewBox="0 0 48 48"><rect x="4" y="4" width="40" height="40" rx="12" fill="#d9503b"/><rect x="13" y="13" width="22" height="22" rx="7" fill="none" stroke="#fff" stroke-width="3"/><circle cx="24" cy="24" r="5.5" fill="none" stroke="#fff" stroke-width="3"/><circle cx="31.5" cy="16.5" r="1.8" fill="#fff"/></svg>@santa.olga.creations</a>
+    </div>
+    <form class="panel" id="contactForm" name="contact" method="POST" data-netlify="true" netlify-honeypot="site-web"><input type="hidden" name="form-name" value="contact"><p hidden><label>Ne pas remplir <input name="site-web"></label></p>
+      <label for="cName">Nom</label><input id="cName" name="nom" required autocomplete="name">
+      <label for="cMail">E-mail</label><input id="cMail" name="email" type="email" required autocomplete="email">
+      <label for="cSubject">Objet</label>
+      <select id="cSubject" name="objet"><option>Commande</option><option>Question</option><option>Cadeau de baptême ou communion</option><option>Autre</option></select>
+      <label for="cMsg">Message</label><textarea id="cMsg" name="message" required></textarea>
+      <button class="btn" type="submit">Envoyer</button>
+      
+      <div id="cOk"></div>
+    </form>
+  </div>
+</section>
+
+<footer class="band">
+  <img src="/img/logo.png" alt="Santa Olga Créations">
+  <p>Objets religieux en plâtre faits main</p>
+  <p><a href="https://www.instagram.com/santa.olga.creations/">Instagram</a> · <a href="#contact">Contact</a></p>
+</footer>
+
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const load=f=>fetch(f,{cache:'no-cache'}).then(r=>r.json()).then(d=>d.items||[]).catch(()=>[]);
+const W='#fbf8f2',E='#e6dfd3';
+const cross='M78 10q22-8 44 0q8 4 6 14l-3 46q22-6 48-2q14 4 12 18v28q2 14-12 18q-26 4-48-2l4 108q2 16-12 18q-17 6-34 0q-14-2-12-18l4-108q-22 6-48 2q-14-4-12-18V86q-2-14 12-18q26-4 48 2l-3-46q-2-10 6-14z';
+const motifs={
+ 'Croix du Bon Pasteur':`<path d="${cross}" fill="${W}" stroke="${E}" stroke-width="3"/><path d="M100 70c-11 0-17 9-15 19 2 8 6 12 6 12l-12 10c-6 6-6 14-4 22l8 72c1 8 34 8 34 0l6-68c2-10-4-18-10-24 4-4 8-10 6-20-2-8-9-11-19-11z" fill="#f2ede4"/><ellipse cx="108" cy="116" rx="18" ry="12" fill="#ece6db"/>`,
+ 'Croix de la Vierge':`<path d="${cross}" fill="${W}" stroke="${E}" stroke-width="3"/><circle cx="100" cy="74" r="20" fill="none" stroke="${E}" stroke-width="2"/><path d="M100 62c-9 0-14 8-13 16 1 6-6 10-8 18l-4 108c0 8 50 8 50 0l-4-108c-2-8-9-12-8-18 1-8-4-16-13-16z" fill="#f2ede4"/>`,
+ 'Vierge à l\'Enfant':`<path d="M100 14c18 0 18 8 30 10s16 12 22 22 14 16 14 30-6 22-4 34 6 22 2 34-14 18-18 28-8 20-20 26-16 4-26 4-16 2-26-4-14-16-20-26-14-18-18-28 2-22 4-34-4-20-4-34 8-20 14-30 10-20 22-22 12-10 30-10z" fill="${W}" stroke="${E}" stroke-width="3"/><path d="M70 214c0-50 6-120 40-140 20-2 30 20 24 46-6 30-14 60-14 94z" fill="#f2ede4"/><circle cx="86" cy="124" r="15" fill="#ece6db"/><path d="M72 150q20-10 44 8q-6 30-40 22z" fill="#ebe4d8"/>`,
+ 'Colombe':`<path d="M30 150q30-6 54 8 6-34 36-62 16-14 40-24-12 22-14 44 26-26 54-30-18 34-46 58 16 10 20 22-22-4-36 4q-30 18-66 8-20-6-42-28z" fill="${W}" stroke="${E}" stroke-width="3"/><circle cx="58" cy="148" r="3" fill="#cfc6b8"/>`
+};
+const sizes=['Petit format','Grand format'];
+const prices={'Petit format':[29,20],'Grand format':[32,25]};
+let fabrics=[],st={m:'Croix du Bon Pasteur',f:0,z:'Grand format'},rating=5;
+
+const chips=(el,arr,key)=>{$(el).innerHTML=arr.map(v=>`<button type="button" class="chip" aria-pressed="${st[key]===v}" data-v="${esc(v)}">${esc(v)}</button>`).join('')};
+function render(){
+ chips('#motifs',Object.keys(motifs),'m');chips('#sizes',sizes,'z');
+ $('#fabrics').innerHTML=fabrics.map((t,i)=>`<button type="button" aria-pressed="${st.f===i}" data-f="${i}"><span style="background-image:url('${encodeURI(t.image)}')"></span>${esc(t.nom)}</button>`).join('');
+ const t=fabrics[st.f];
+ $('#fabric').style.backgroundImage=t?`url('${encodeURI(t.image)}')`:'none';
+ $('#piece').innerHTML=motifs[st.m];
+ $('#frame').classList.toggle('small',st.z==='Petit format');
+ const dove=st.m==='Colombe',p=prices[st.z][dove?1:0];
+ $('#recap').textContent=[st.m,t?.nom,st.z].filter(Boolean).join(' · ');
+ $('#price').textContent=dove?`${p} € la colombe`:`${p} € encadré`;
+}
+$('#motifs').onclick=e=>{const b=e.target.closest('button');if(b){st.m=b.dataset.v;render()}};
+$('#sizes').onclick=e=>{const b=e.target.closest('button');if(b){st.z=b.dataset.v;render()}};
+$('#fabrics').onclick=e=>{const b=e.target.closest('button');if(b){st.f=+b.dataset.f;render()}};
+$('#ask').onclick=()=>{$('#cSubject').value='Commande';$('#cMsg').value=`Bonjour Olga,\nJe souhaiterais commander : ${st.m}, tissu « ${fabrics[st.f]?.nom||''} », ${st.z.toLowerCase()}.\nMerci !`};
+render();
+
+load('/data/creations.json').then(items=>{
+ $('#products').innerHTML=items.map(p=>`<article class="card"><img src="${encodeURI(p.image)}" alt="${esc(p.titre)}" loading="lazy"><div><h3>${esc(p.titre)}</h3><p>${esc(p.description)}</p><span class="price">${esc(p.prix)}</span></div></article>`).join('');
+});
+load('/data/tissus.json').then(items=>{fabrics=items;render()});
+load('/data/avis.json').then(items=>{
+ $('#reviews').innerHTML=items.length?items.map(r=>`<div class="review"><b>${'★'.repeat(Math.max(1,Math.min(5,+r.note||5)))}</b> <strong>${esc(r.prenom)}</strong><p style="margin:4px 0 0">${esc(r.texte)}</p></div>`).join(''):'<div class="empty">Aucun avis publié pour l\'instant.<br>Soyez la première personne à partager le vôtre !</div>';
+});
+
+function stars(){$('#stars').innerHTML=[1,2,3,4,5].map(i=>`<button type="button" aria-label="${i} sur 5" class="${i<=rating?'on':''}" data-i="${i}">★</button>`).join('');$('#rNote').value=rating}
+$('#stars').onclick=e=>{const b=e.target.closest('button');if(b){rating=+b.dataset.i;stars()}};stars();
+
+function send(form,box,ok){
+ form.onsubmit=e=>{e.preventDefault();
+  const body=new URLSearchParams(new FormData(form)).toString();
+  fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body})
+   .then(r=>{if(!r.ok)throw 0;$(box).innerHTML=`<div class="ok">${ok}</div>`;form.reset();rating=5;stars()})
+   .catch(()=>{$(box).innerHTML='<div class="ok" style="background:#fde3dc;color:#a3321f">L\'envoi n\'a pas fonctionné. Vous pouvez écrire à Olga sur Instagram : @santa.olga.creations</div>'});
+ };
+}
+send($('#reviewForm'),'#rOk','Merci ! Votre avis sera publié après validation par Olga.');
+send($('#contactForm'),'#cOk','Merci, votre message a bien été transmis à Olga. Elle vous répondra rapidement.');
+}
+</script>
+
+</body>
+</html>
