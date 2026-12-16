@@ -1,0 +1,51 @@
+backend:
+  name: github
+  repo: Ezekyell/santa-olga-site
+  branch: main
+
+locale: fr
+media_folder: img/uploads
+public_folder: /img/uploads
+site_url: https://santaolgacreations.com
+display_url: https://santaolgacreations.com
+
+collections:
+  - name: site
+    label: Contenu du site
+    files:
+      - name: creations
+        label: Créations
+        file: data/creations.json
+        fields:
+          - label: Créations
+            name: items
+            widget: list
+            summary: "{{fields.titre}} · {{fields.prix}}"
+            fields:
+              - {label: Photo, name: image, widget: image}
+              - {label: Titre, name: titre, widget: string}
+              - {label: Description, name: description, widget: text}
+              - {label: Prix affiché, name: prix, widget: string, hint: "Par exemple : Encadrée dès 29 €"}
+      - name: tissus
+        label: Tissus
+        file: data/tissus.json
+        fields:
+          - label: Tissus
+            name: items
+            widget: list
+            summary: "{{fields.nom}}"
+            fields:
+              - {label: Photo du tissu, name: image, widget: image}
+              - {label: Nom, name: nom, widget: string}
+      - name: avis
+        label: Avis publiés
+        file: data/avis.json
+        fields:
+          - label: Avis
+            name: items
+            widget: list
+            summary: "{{fields.prenom}} · {{fields.note}}/5"
+            fields:
+              - {label: Prénom, name: prenom, widget: string}
+              - {label: Note, name: note, widget: number, value_type: int, min: 1, max: 5, default: 5}
+              - {label: Avis, name: texte, widget: text}
